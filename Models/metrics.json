@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.5714,
+  "total_records": 210,
+  "training_records": 168,
+  "testing_records": 42,
+  "labels": [
+    "negative",
+    "positive"
+  ]
+}
